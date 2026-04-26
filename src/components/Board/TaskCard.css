@@ -1,0 +1,62 @@
+.task-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 14px;
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.15s, box-shadow 0.2s;
+  position: relative;
+}
+.task-card:hover {
+  border-color: rgba(99,102,241,0.4);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+
+.task-card-top {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 9px;
+}
+
+.priority-badge {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.4px;
+  padding: 3px 8px; border-radius: 5px;
+}
+
+.task-del-btn {
+  background: none; border: none; color: rgba(255,255,255,0.2);
+  cursor: pointer; font-size: 12px; padding: 2px 5px; border-radius: 4px;
+  transition: color 0.15s, background 0.15s; line-height: 1;
+}
+.task-del-btn:hover { color: #f87171; background: rgba(239,68,68,0.15); }
+
+.task-title {
+  color: rgba(255,255,255,0.9); font-size: 13.5px; font-weight: 600;
+  margin: 0 0 7px; line-height: 1.4;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.task-desc {
+  color: rgba(255,255,255,0.38); font-size: 12px; line-height: 1.5;
+  margin: 0 0 10px;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+
+.task-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
+.task-tag {
+  background: rgba(99,102,241,0.12); border: 1px solid rgba(99,102,241,0.2);
+  color: #a5b4fc; font-size: 10.5px; border-radius: 4px; padding: 2px 7px;
+}
+.task-tag.muted { background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); color: rgba(255,255,255,0.3); }
+
+.task-footer {
+  display: flex; justify-content: space-between; align-items: center;
+}
+.task-time { color: rgba(255,255,255,0.25); font-size: 11px; }
+.task-move-btn {
+  background: none; border: none; color: rgba(99,102,241,0.6);
+  font-size: 11px; cursor: pointer; padding: 0;
+  font-family: 'DM Sans', sans-serif; font-weight: 500;
+  transition: color 0.15s;
+}
+.task-move-btn:hover { color: #818cf8; }
