@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/taskflow-app/static/css/main.675e91ea.css",
+    "main.js": "/taskflow-app/static/js/main.12c0d88d.js",
+    "index.html": "/taskflow-app/index.html",
+    "main.675e91ea.css.map": "/taskflow-app/static/css/main.675e91ea.css.map",
+    "main.12c0d88d.js.map": "/taskflow-app/static/js/main.12c0d88d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.675e91ea.css",
+    "static/js/main.12c0d88d.js"
+  ]
+}
